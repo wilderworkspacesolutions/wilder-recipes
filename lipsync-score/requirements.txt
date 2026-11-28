@@ -1,0 +1,5 @@
+numpy
+opencv-python
+mediapipe
+librosa
+# ffmpeg must be on PATH if you do not pass --audio

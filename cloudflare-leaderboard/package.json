@@ -1,0 +1,17 @@
+{
+  "name": "cloudflare-leaderboard",
+  "version": "1.0.0",
+  "description": "Top-10 game leaderboards on a Cloudflare Worker and D1 (free tier).",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "db:local": "wrangler d1 execute game-scores --local --file schema.sql",
+    "db:remote": "wrangler d1 execute game-scores --remote --file schema.sql",
+    "test:schema": "node test/schema-check.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

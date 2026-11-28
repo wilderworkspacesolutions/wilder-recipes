@@ -1,0 +1,89 @@
+{
+  "fps": 30,
+  "out_dir": "out",
+  "fonts": {
+    "lore": "fonts/YourFont-SemiBold.ttf",
+    "hit": "fonts/YourFont-Bold.ttf",
+    "small": "fonts/YourMono-Regular.ttf"
+  },
+  "colors": {
+    "accent": [159, 232, 255],
+    "text": [236, 240, 246],
+    "muted": [150, 160, 175]
+  },
+  "music": { "path": "music/track.mp3", "start": 0.0, "loudness": -14 },
+
+  "sources": {
+    "opening": { "wide": "clips/opening-16x9.mp4", "vertical": "clips/opening-9x16.mp4" },
+    "wide_vista": "clips/wide-vista.mp4",
+    "action_a": "clips/action-a.mp4",
+    "action_b": "clips/action-b.mp4",
+    "feature_1": "clips/feature-1.mp4",
+    "feature_2": "clips/feature-2.mp4",
+    "big_moment": "clips/big-moment.mp4"
+  },
+
+  "end_card": {
+    "logo": "art/logo.png",
+    "wordmark": "YOUR TITLE",
+    "mark_at": 0.8,
+    "dim": 0.62,
+    "lines": [
+      { "text": "OUT NOW", "font": "hit", "size": 64, "color": "accent", "y": 0.55, "y_vertical": 0.53, "spacing": 10, "at": 2.0 },
+      { "text": "PLAY FREE AT EXAMPLE.COM", "font": "lore", "size": 40, "color": "text", "y": 0.66, "y_vertical": 0.60, "spacing": 8, "at": 2.8 },
+      { "text": "A SMALL STUDIO PRODUCTION", "font": "small", "size": 26, "color": "muted", "y": 0.80, "y_vertical": 0.88, "spacing": 6, "at": 3.6 }
+    ]
+  },
+
+  "outputs": {
+    "wide": {
+      "size": [1920, 1080],
+      "file": "trailer-60s-16x9.mp4",
+      "letterbox": 2.39,
+      "music_start": 0.0,
+      "clips": [
+        ["opening", 0.0, 6.0], ["opening", 6.0, 4.0], ["wide_vista", 0.0, 5.0], ["action_a", 2.0, 4.0],
+        ["big_moment", 5.6, 1.0], ["big_moment", 6.6, 3.35], ["feature_1", 0.5, 2.65], ["feature_2", 6.0, 2.7],
+        ["action_b", 3.0, 2.65], ["action_b", 6.0, 2.65], ["wide_vista", 1.5, 2.65], ["action_a", 5.0, 2.7],
+        ["feature_2", 9.0, 2.65], ["action_b", 12.5, 2.7], ["feature_1", 3.0, 2.65], ["action_a", 7.3, 2.65],
+        ["big_moment", 9.6, 4.0], ["wide_vista", 2.0, 4.0], ["opening", 0.5, 4.0]
+      ],
+      "titles": [
+        { "start": 1.2, "end": 4.8, "lines": ["ONE SIMPLE IDEA"], "style": "lore" },
+        { "start": 6.3, "end": 9.7, "lines": ["A WORLD BUILT", "AROUND IT"], "style": "lore" },
+        { "start": 10.3, "end": 14.7, "lines": ["OVER 100", "PLACES TO SEE"], "style": "lore" },
+        { "start": 15.2, "end": 18.8, "lines": ["AND FRIENDS", "TO SEE THEM WITH"], "style": "lore" },
+        { "start": 23.5, "end": 25.9, "lines": ["BUILD"], "style": "hit" },
+        { "start": 26.1, "end": 28.6, "lines": ["EXPLORE"], "style": "hit" },
+        { "start": 28.8, "end": 33.9, "lines": ["PLAY TOGETHER", "LIVE"], "style": "hit" },
+        { "start": 34.1, "end": 39.2, "lines": ["MAKE IT", "YOUR OWN"], "style": "hit" },
+        { "start": 39.45, "end": 44.6, "lines": ["TEAM UP.", "TAKE ON MORE."], "style": "hit" },
+        { "start": 44.8, "end": 49.9, "lines": ["MANY PATHS.", "ONE WORLD."], "style": "hit" },
+        { "start": 50.1, "end": 53.8, "lines": ["FREE TO PLAY", "ON DESKTOP AND MOBILE"], "style": "lore" }
+      ],
+      "flashes": [[20.0, 1.0], [23.35, 0.35], [28.7, 0.35], [34.0, 0.35], [39.35, 0.35], [44.7, 0.35], [50.0, 0.5]],
+      "end": 54.0
+    },
+
+    "vertical": {
+      "size": [1080, 1920],
+      "file": "trailer-short-9x16.mp4",
+      "music_start": 0.0,
+      "clips": [
+        ["opening", 0.0, 3.0], ["big_moment", 4.6, 1.0], ["big_moment", 6.6, 3.35], ["feature_1", 0.5, 2.65],
+        ["feature_2", 6.0, 2.7], ["action_b", 3.0, 2.65], ["action_b", 6.0, 2.65], ["wide_vista", 0.0, 2.65],
+        ["action_a", 5.0, 2.7], ["big_moment", 9.6, 4.0], ["opening", 7.0, 3.0]
+      ],
+      "titles": [
+        { "start": 0.3, "end": 3.0, "lines": ["OVER 100", "PLACES TO SEE"], "style": "lore" },
+        { "start": 4.2, "end": 7.2, "lines": ["YOUR TITLE", "IS OUT NOW"], "style": "hit" },
+        { "start": 7.45, "end": 9.9, "lines": ["BUILD"], "style": "hit" },
+        { "start": 10.1, "end": 12.6, "lines": ["EXPLORE"], "style": "hit" },
+        { "start": 12.8, "end": 17.9, "lines": ["PLAY", "TOGETHER"], "style": "hit" },
+        { "start": 18.1, "end": 23.2, "lines": ["MAKE IT", "YOUR OWN"], "style": "hit" }
+      ],
+      "flashes": [[4.0, 1.0], [7.35, 0.35], [12.7, 0.35], [18.0, 0.35], [23.35, 0.5]],
+      "end": 23.4
+    }
+  }
+}

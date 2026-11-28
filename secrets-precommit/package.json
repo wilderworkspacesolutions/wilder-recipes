@@ -1,0 +1,13 @@
+{
+  "name": "secrets-precommit",
+  "version": "1.0.0",
+  "description": "Zero-dependency git pre-commit check that blocks Steam login files, .env, keys, tokens and binaries.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "check-secrets": "check-secrets.mjs" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "check": "node check-secrets.mjs",
+    "check:all": "node check-secrets.mjs --all"
+  }
+}

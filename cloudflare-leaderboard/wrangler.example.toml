@@ -1,0 +1,21 @@
+# Copy to wrangler.toml and fill in the placeholders. Do not commit real IDs if your repo is public.
+name = "game-scores"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Exact origins (scheme + host, no trailing slash) whose pages may call the API.
+ALLOWED_ORIGINS = "https://your-game-site.example"
+# Optional: regexes for whole families of origins, e.g. a game host that serves from random subdomains.
+# ALLOWED_ORIGIN_PATTERNS = "^https://[a-z0-9-]+\\.your-cdn\\.example$"
+# "1" allows http://localhost:<port> and http://127.0.0.1:<port>. Handy for dev; turn off if you like.
+ALLOW_LOCALHOST = "1"
+
+# SALT is a secret, not a var. Set it with:  npx wrangler secret put SALT
+# For `wrangler dev`, put SALT=<anything> in a local .dev.vars file (and gitignore it).
+
+# Create the database with `npx wrangler d1 create game-scores`, then paste the id it prints.
+[[d1_databases]]
+binding = "DB"
+database_name = "game-scores"
+database_id = "<your-d1-database-id>"

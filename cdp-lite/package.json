@@ -1,0 +1,13 @@
+{
+  "name": "cdp-lite",
+  "version": "1.0.0",
+  "description": "Zero-dependency Chrome DevTools Protocol driver for Node 22+: launch, eval, screenshot, console errors.",
+  "license": "MIT",
+  "type": "module",
+  "main": "cdp.mjs",
+  "exports": "./cdp.mjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "example": "node example.mjs"
+  }
+}

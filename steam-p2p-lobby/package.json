@@ -1,0 +1,22 @@
+{
+  "name": "steam-p2p-lobby",
+  "version": "1.0.0",
+  "description": "Friends-only Steam lobbies with reliable and unreliable P2P relay for steamworks.js, testable with a fake Steam client.",
+  "main": "transport.js",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "peerDependencies": {
+    "steamworks.js": ">=0.3.0"
+  },
+  "peerDependenciesMeta": {
+    "steamworks.js": {
+      "optional": true
+    }
+  }
+}

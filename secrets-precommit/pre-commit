@@ -1,0 +1,4 @@
+#!/bin/sh
+# Git pre-commit hook. Copy to .git/hooks/pre-commit (and chmod +x on macOS/Linux).
+# Assumes check-secrets.mjs lives in scripts/ of your repo; change the path if not.
+exec node "$(git rev-parse --show-toplevel)/scripts/check-secrets.mjs"

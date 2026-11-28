@@ -1,0 +1,8 @@
+numpy
+Pillow
+# optional: CPU in the stats line, higher process priority on Windows
+psutil
+# optional: only for youtube_api.enabled = true
+google-api-python-client
+google-auth
+google-auth-oauthlib

@@ -1,0 +1,59 @@
+# Copy to station.toml and edit. Relative paths are relative to this file.
+# The stream key is NOT set here: it is read from the environment variable named in stream_key_env.
+
+name = "My Radio"
+
+# Music: every audio file under music_dir (sorted), or an .m3u/.m3u8 playlist if set.
+music_dir = "./music"
+playlist = ""
+extensions = [".mp3", ".flac", ".wav", ".ogg", ".m4a", ".opus", ".aac"]
+shuffle = true             # false = play in order and wrap
+avoid_same_album = true    # shuffle never picks the same folder twice in a row
+min_track_seconds = 20
+rescan_hours = 24          # new files join the rotation without a restart
+
+# Audio
+crossfade_seconds = 3.0
+normalize = true           # gain toward target_db, at most max_gain_db either way, peaks kept under 90%
+target_db = -16.0
+max_gain_db = 6.0
+
+# Picture
+resolution = 1080          # 1080 or 720
+video_kbps = 0             # 0 = default cap (3000 at 1080p, 2000 at 720p; 2500 / 1800 with background_video)
+audio_kbps = 160
+encoder = "auto"           # auto (NVENC if it works, else x264), nvenc, x264
+background_image = "./background.jpg"
+background_video = ""      # set to a seamless .mp4 loop to use it instead of the image layout
+per_track_cover = true     # use cover.jpg / folder.jpg next to each track when present
+show_cover_art = true      # the big cover on the right
+logo_image = ""            # optional PNG with transparency, top left
+font_bold = ""             # empty = a common system font
+font_regular = ""
+
+# Overlay text. Fields: {title} {artist} {album} {filename}
+label_text = "NOW PLAYING"
+line1_template = "{title}"
+line2_template = "from   {album}"
+footer_text = ""           # small text at the right of the lower third
+
+# Output
+ingest_url = "rtmps://a.rtmps.youtube.com/live2"
+stream_key_env = "YOUTUBE_STREAM_KEY"
+backup_ingest = true       # after repeated quick failures, alternate with YouTube's backup ingest
+stall_seconds = 60         # restart ffmpeg if it reports no progress for this long
+pause_file = "./PAUSE"     # while this file exists the station idles; creating it stops a live stream
+work_dir = "./radio-work"  # state, log, lock and overlay files
+
+[youtube_api]
+enabled = false
+token_env = "YOUTUBE_TOKEN_FILE"               # env var holding the path of the OAuth token file
+client_secrets_env = "YOUTUBE_CLIENT_SECRETS"  # env var holding the path of the OAuth client JSON (for auth)
+title = "My Radio (24/7)"
+description = ""
+privacy = "unlisted"                           # public, unlisted or private
+category_id = "10"                             # 10 = Music
+tags = []
+made_for_kids = false
+contains_synthetic_media = false
+check_hours = 2

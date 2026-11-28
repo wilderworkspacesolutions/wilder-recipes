@@ -1,0 +1,14 @@
+{
+  "name": "typing-counter",
+  "version": "1.0.0",
+  "description": "Privacy-safe system-wide letter and word counter: each key is reduced to letter, word break or ignore, nothing stored.",
+  "license": "MIT",
+  "main": "counter.js",
+  "scripts": {
+    "test": "node --test",
+    "example": "node example.js"
+  },
+  "dependencies": {
+    "uiohook-napi": "^1.5.4"
+  }
+}
